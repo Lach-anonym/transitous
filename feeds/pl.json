@@ -2453,9 +2453,20 @@
             "type": "http",
             "spec": "gtfs",
             "url": "http://mzdiz.pl/gtfs/ITSWloclawek.zip",
+            "url-override": "https://api.zbiorkom.live/api6-open/wloclawek/gtfs/default",
             "license": {
-                "spdx-identifier": "CC0-1.0"
+                "spdx-identifier": "MIT"
             }
+        },
+        {
+            "name": "Włocławek",
+            "type": "url",
+            "spec": "gtfs-rt",
+            "url": "https://api.zbiorkom.live/api6-open/wloclawek/gtfsRealtime/default/tripUpdates,serviceAlerts",
+            "license": {
+                "spdx-identifier": "MIT"
+            },
+            "use-feed-proxy": true
         },
         {
             "name": "Zakopane",
